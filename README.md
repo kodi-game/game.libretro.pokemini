@@ -8,7 +8,7 @@ To use a real BIOS, place *bios.min* in the emulator's userdata folder.
 
 ### License
 
-GPLv3
+GPL-3.0-or-later
 
 ### Icon
 
